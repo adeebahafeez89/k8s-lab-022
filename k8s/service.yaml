@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: web022
+spec:
+  selector:
+    app: web022
+  ports:
+    - port: 80
+      targetPort: 80

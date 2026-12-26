@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web022
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: web022
+  template:
+    metadata:
+      labels:
+        app: web022
+    spec:
+      containers:
+        - name: web
+          image: myweb:1.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
